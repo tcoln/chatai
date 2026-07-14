@@ -90,7 +90,7 @@ class NetworkSyncService {
         'platform': Platform.operatingSystem,
         'version': Platform.operatingSystemVersion,
         'timestamp': DateTime.now().toIso8601String(),
-        'appName': 'ChatMcp',
+        'appName': '广东云工具箱',
         'serverUrl': 'http://$_ipAddress:$_port',
         'displayName': '${Platform.localHostname} (${Platform.operatingSystem})',
       };

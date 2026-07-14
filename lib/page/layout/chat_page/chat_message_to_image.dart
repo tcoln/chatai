@@ -85,7 +85,7 @@ class _ListViewToImageScreenState extends State<ListViewToImageScreen> {
                     Expanded(
                       child: Text(ProviderManager.chatProvider.activeChat!.title, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
                     ),
-                    Text("by ChatMcp", style: const TextStyle(fontSize: 12, fontWeight: FontWeight.bold)),
+                    Text("by 广东云工具箱", style: const TextStyle(fontSize: 12, fontWeight: FontWeight.bold)),
                   ],
                 ),
               ),
